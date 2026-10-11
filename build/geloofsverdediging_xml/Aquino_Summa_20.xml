@@ -1636,7 +1636,7 @@
   <type>ad</type>
   <index>1</index>
   <reference>4.13.2.ad</reference>
-  <nl>I. Zoals Hieronymus (Commentaar op Matthaeus, 4e B.) zegt, &#171; is aan Hem macht gegeven, die kort tevoren was gekruisigd en begraven, en die daarna verrees &#187;, dus aan Christus als mens. Maar dat Hem alle macht gegeven is, zegt Hij om de vereniging, waardoor het gebeurde, dat een mens almachtig was, zoals boven is gezegd (Vorig Art., Antw. op de 1&#176; B.). En al was dat voor de Verrijzenis aan de Engelen bekend, na de Verrijzenis werd het aan alle mensen bekend, zoals Remigius zegt: &#171; Men zegt, dat de dingen dan geschieden, als zij bekend worden &#187;. Daarom zei de Heer na de Verrijzenis, dat Hem alle macht in hemel en op aarde gegeven was. </nl>
+  <nl>Zoals Hieronymus (Commentaar op Matthaeus, 4e B.) zegt, &#171; is aan Hem macht gegeven, die kort tevoren was gekruisigd en begraven, en die daarna verrees &#187;, dus aan Christus als mens. Maar dat Hem alle macht gegeven is, zegt Hij om de vereniging, waardoor het gebeurde, dat een mens almachtig was, zoals boven is gezegd (Vorig Art., Antw. op de 1&#176; B.). En al was dat voor de Verrijzenis aan de Engelen bekend, na de Verrijzenis werd het aan alle mensen bekend, zoals Remigius zegt: &#171; Men zegt, dat de dingen dan geschieden, als zij bekend worden &#187;. Daarom zei de Heer na de Verrijzenis, dat Hem alle macht in hemel en op aarde gegeven was. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
@@ -5236,7 +5236,16 @@
   <type>arg</type>
   <index>2</index>
   <reference>4.2.3.arg</reference>
-  <nl>De hypostase is niets anders dan de tot een eenling geworden zelfstandigheid, zoals Bo&#235;tius zegt in het boek Over de Twee Naturen. Nu is het duidelijk dat er in Christus een eenling-zelfstandigheid is buiten de hypostase van het Woord, namelijk het lichaam, de ziel en wat uit hen is samengesteld. Dus is er in Christus nog een andere hypostase dan die van het Woord. 3) De hypostase van het Woord kan men niet rangschikken bij een geslacht of een soort, zoals blijkt uit wat in het eerste deel is gezegd. Nu wordt Christus tot de mensensoort gerekend in zover Hij mens geworden is; Dionysius zegt immers in het boek Over de Goddelijke Namen: &#171; Binnen de begrensdheid van onze natuur kwam Hij, die de hele natuurlijke orde ver overtreffend te boven gaat &#187;, maar hij valt niet onder de soort mens, tenzij als hypostase van menselijke natuur. Dus is er in Christus nog een andere hypostase als die van het Woord. Hiertegenover staat echter het gezegde van Damascenus in het 3e boek (Over het Ware Geloof, 4e H.): &#171; In onze Heer Jesus Christus erkennen wij twee naturen, maar een hypostase &#187;. </nl>
+  <nl>De hypostase is niets anders dan de tot een eenling geworden zelfstandigheid, zoals Bo&#235;tius zegt in het boek Over de Twee Naturen. Nu is het duidelijk dat er in Christus een eenling-zelfstandigheid is buiten de hypostase van het Woord, namelijk het lichaam, de ziel en wat uit hen is samengesteld. Dus is er in Christus nog een andere hypostase dan die van het Woord. </nl>
+  </lemma>
+<lemma>
+    <liber>4</liber>
+  <quaestio>2</quaestio>
+  <articulus>3</articulus>
+  <type>arg</type>
+  <index>3</index>
+  <reference>4.2.3.arg</reference>
+  <nl>De hypostase van het Woord kan men niet rangschikken bij een geslacht of een soort, zoals blijkt uit wat in het eerste deel is gezegd. Nu wordt Christus tot de mensensoort gerekend in zover Hij mens geworden is; Dionysius zegt immers in het boek Over de Goddelijke Namen: &#171; Binnen de begrensdheid van onze natuur kwam Hij, die de hele natuurlijke orde ver overtreffend te boven gaat &#187;, maar hij valt niet onder de soort mens, tenzij als hypostase van menselijke natuur. Dus is er in Christus nog een andere hypostase als die van het Woord. Hiertegenover staat echter het gezegde van Damascenus in het 3e boek (Over het Ware Geloof, 4e H.): &#171; In onze Heer Jesus Christus erkennen wij twee naturen, maar een hypostase &#187;. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
@@ -5299,7 +5308,16 @@
   <type>arg</type>
   <index>3</index>
   <reference>4.2.4.arg</reference>
-  <nl>Wat samengesteld is heeft dezelfde aard als zijn bestanddelen, zoals uit lichamen alleen een lichaam kan worden gemaakt. Nemen wij dus in Christus iets aan, dat uit naturen is samengesteld, dan volgt, dat dit geen persoon is, maar een natuur, en dan zou er in Christus een vereniging in natuur zijn, wat met het bovengezegde strijdt. Hiertegenover staat het gezegde van Damascenus in het 3e boek *Over het Ware Geloof* (4e H.): &#171; Wij erkennen, dat er in onze Heer Jesus Christus twee naturen zijn, maar slechts een hypostase, uit die twee naturen samengesteld &#187;. </nl>
+  <nl>Wat samengesteld is heeft dezelfde aard als zijn bestanddelen, zoals uit lichamen alleen een lichaam kan worden gemaakt. Nemen wij dus in Christus iets aan, dat uit naturen is samengesteld, dan volgt, dat dit geen persoon is, maar een natuur, en dan zou er in Christus een vereniging in natuur zijn, wat met het bovengezegde strijdt. </nl>
+  </lemma>
+<lemma>
+    <liber>4</liber>
+  <quaestio>2</quaestio>
+  <articulus>4</articulus>
+  <type>sc</type>
+  <index>1</index>
+  <reference>4.2.4.sc</reference>
+  <nl>Hiertegenover staat het gezegde van Damascenus in het 3e boek *Over het Ware Geloof* (4e H.): &#171; Wij erkennen, dat er in onze Heer Jesus Christus twee naturen zijn, maar slechts een hypostase, uit die twee naturen samengesteld &#187;. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
@@ -5650,7 +5668,7 @@
   <type>arg</type>
   <index>1</index>
   <reference>4.2.9.arg</reference>
-  <nl>Men beweert, dat de vereniging van twee naturen in Christus niet de grootste vereniging is. &#8212; I. Want wat verenigd is, staat voor wat het een-zijn betreft, lager dan wat &#233;&#233;n is, daar iets verenigd wordt genoemd, omdat het deelt in het &#233;&#233;n-zijn, maar &#233;&#233;n, omdat het door zijn wezen een is. Bij de geschapen dingen echter is er ook iets, dat zonder de minste beperking &#233;&#233;n wordt genoemd, zoals blijkt uit de eenheid zelf, die beginsel van het getal is. En daarom bezit de vereniging, waarover wij spreken, niet de grootste eenheid. </nl>
+  <nl>Men beweert, dat de vereniging van twee naturen in Christus niet de grootste vereniging is. Want wat verenigd is, staat voor wat het een-zijn betreft, lager dan wat &#233;&#233;n is, daar iets verenigd wordt genoemd, omdat het deelt in het &#233;&#233;n-zijn, maar &#233;&#233;n, omdat het door zijn wezen een is. Bij de geschapen dingen echter is er ook iets, dat zonder de minste beperking &#233;&#233;n wordt genoemd, zoals blijkt uit de eenheid zelf, die beginsel van het getal is. En daarom bezit de vereniging, waarover wij spreken, niet de grootste eenheid. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
@@ -5713,7 +5731,16 @@
   <type>ad</type>
   <index>3</index>
   <reference>4.2.9.ad</reference>
-  <nl>De eenheid van de goddelijke persoon is groter dan de eenheid in natuur en persoon bij ons; daarom is de eenheid van de menswording groter dan de eenheid tussen ziel en lichaam bij ons. Omdat het daartegenover gestelde bewijs een verkeerde veronderstelling maakt, namelijk dat de eenheid van de menswording groter zou zijn dan de eenheid in wezen der goddelijke personen, moeten wij op de tekst van Augustinus antwoorden, dat de menselijke natuur niet meer in de Zoon is dan de Zoon in de Vader, maar veel minder. In zeker opzicht is de mens echter meer in de Zoon dan de Zoon in de Vader, omdat er namelijk dezelfde drager is van hem, die ik mens noem, als het over Christus gaat, en van Hem, die ik Zoon Gods noem; maar de drager van Vader en Zoon is niet dezelfde. </nl>
+  <nl>De eenheid van de goddelijke persoon is groter dan de eenheid in natuur en persoon bij ons; daarom is de eenheid van de menswording groter dan de eenheid tussen ziel en lichaam bij ons. </nl>
+  </lemma>
+<lemma>
+    <liber>4</liber>
+  <quaestio>2</quaestio>
+  <articulus>9</articulus>
+  <type>ad</type>
+  <index>4</index>
+  <reference>4.2.9.ad</reference>
+  <nl>Omdat het daartegenover gestelde bewijs een verkeerde veronderstelling maakt, namelijk dat de eenheid van de menswording groter zou zijn dan de eenheid in wezen der goddelijke personen, moeten wij op de tekst van Augustinus antwoorden, dat de menselijke natuur niet meer in de Zoon is dan de Zoon in de Vader, maar veel minder. In zeker opzicht is de mens echter meer in de Zoon dan de Zoon in de Vader, omdat er namelijk dezelfde drager is van hem, die ik mens noem, als het over Christus gaat, en van Hem, die ik Zoon Gods noem; maar de drager van Vader en Zoon is niet dezelfde. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
@@ -5830,7 +5857,25 @@
   <type>sc</type>
   <index>1</index>
   <reference>4.20.2.sc</reference>
-  <nl>Maar daartegenover staat, dat Augustinus in het 1e boek Over de Drievuldigheid (7e H.) zegt, dat &#171; de Waarheid aantoont, dat de Zoon op dezelfde manier, (waarop namelijk de Vader groter dan Christus is naar de menselijke natuur), ook minder is dan Zichzelf &#187;. 2. Zoals hij op dezelfde plaats redeneert, is de gestalte van een slaaf zo door Gods Zoon aangenomen, dat Hij de gestalte van God niet verloor. Nu is de Vader naar de gestalte Gods, die Vader en Zoon gemeenschappelijk bezitten, groter dan de Zoon naar de menselijke natuur. Dus is ook de Zoon groter dan Zichzelf naar de menselijke natuur. 3. Naar de menselijke natuur is Christus dienaar van God de Vader naar Joannes (20,17) : &#171; Ik stijg op naar Uw en Mijn Vader, naar Uw en Mijn God &#187;. Maar wie slaaf is van de Vader is ook dienaar van de Zoon; want anders zou niet alles wat van de Vader is ook van de Zoon zijn. En dus is Christus dienaar van Zichzelf en aan Zichzelf onderworpen. </nl>
+  <nl>Maar daartegenover staat, dat Augustinus in het 1e boek Over de Drievuldigheid (7e H.) zegt, dat &#171; de Waarheid aantoont, dat de Zoon op dezelfde manier, (waarop namelijk de Vader groter dan Christus is naar de menselijke natuur), ook minder is dan Zichzelf &#187;. </nl>
+  </lemma>
+<lemma>
+    <liber>4</liber>
+  <quaestio>20</quaestio>
+  <articulus>2</articulus>
+  <type>sc</type>
+  <index>2</index>
+  <reference>4.20.2.sc</reference>
+  <nl>Zoals hij op dezelfde plaats redeneert, is de gestalte van een slaaf zo door Gods Zoon aangenomen, dat Hij de gestalte van God niet verloor. Nu is de Vader naar de gestalte Gods, die Vader en Zoon gemeenschappelijk bezitten, groter dan de Zoon naar de menselijke natuur. Dus is ook de Zoon groter dan Zichzelf naar de menselijke natuur. </nl>
+  </lemma>
+<lemma>
+    <liber>4</liber>
+  <quaestio>20</quaestio>
+  <articulus>2</articulus>
+  <type>sc</type>
+  <index>3</index>
+  <reference>4.20.2.sc</reference>
+  <nl>Naar de menselijke natuur is Christus dienaar van God de Vader naar Joannes (20,17) : &#171; Ik stijg op naar Uw en Mijn Vader, naar Uw en Mijn God &#187;. Maar wie slaaf is van de Vader is ook dienaar van de Zoon; want anders zou niet alles wat van de Vader is ook van de Zoon zijn. En dus is Christus dienaar van Zichzelf en aan Zichzelf onderworpen. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
@@ -5848,7 +5893,7 @@
   <type>ad</type>
   <index>1</index>
   <reference>4.20.2.ad</reference>
-  <nl>I. Cyrillus en Damascenus ontkennen dat Christus Heer is van zichzelf, in zover dat een meervoudigheid van dragers zou insluiten, wat nodig is om iemand zonder beperking Heer van een ander te noemen. </nl>
+  <nl>Cyrillus en Damascenus ontkennen dat Christus Heer is van zichzelf, in zover dat een meervoudigheid van dragers zou insluiten, wat nodig is om iemand zonder beperking Heer van een ander te noemen. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
@@ -5866,7 +5911,16 @@
   <type>ad</type>
   <index>3</index>
   <reference>4.20.2.ad</reference>
-  <nl>Om verschillende delen van de mens, waarvan het ene hoger en het andere lager is, zegt de Filosoof zelfs in het 5e boek Over de Zedeleer (11e H., n. 9), dat &#171; er rechtvaardigheid bestaat van de mens tegenover zichzelf &#187;, in zover het begerend en tegenstrevend vermogen aan het verstand gehoorzamen. Op deze manier kan een mens ook om verschil tussen zijn delen aan zichzelf onderworpen zijn als heer en dienaar. Uit het gezegde blijkt wat men op de andere bewijzen moet antwoorden. Want Augustinus zegt dat de Zoon naar de menselijke natuur en niet om een verschil in drager aan Zichzelf onderworpen en minder dan Zichzelf is. </nl>
+  <nl>Om verschillende delen van de mens, waarvan het ene hoger en het andere lager is, zegt de Filosoof zelfs in het 5e boek Over de Zedeleer (11e H., n. 9), dat &#171; er rechtvaardigheid bestaat van de mens tegenover zichzelf &#187;, in zover het begerend en tegenstrevend vermogen aan het verstand gehoorzamen. Op deze manier kan een mens ook om verschil tussen zijn delen aan zichzelf onderworpen zijn als heer en dienaar. </nl>
+  </lemma>
+<lemma>
+    <liber>4</liber>
+  <quaestio>20</quaestio>
+  <articulus>2</articulus>
+  <type>ad</type>
+  <index>4</index>
+  <reference>4.20.2.ad</reference>
+  <nl>Uit het gezegde blijkt wat men op de andere bewijzen moet antwoorden. Want Augustinus zegt dat de Zoon naar de menselijke natuur en niet om een verschil in drager aan Zichzelf onderworpen en minder dan Zichzelf is. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
@@ -6154,7 +6208,7 @@
   <type>ad</type>
   <index>1</index>
   <reference>4.21.4.ad</reference>
-  <nl>De heiligen leggen dit gebed om het wegnemen der kelk verschillend uit. Want Hilarius zegt (op Matthaeus, 31e H., n. 7): &#171; Als Hij vraagt, dat zij van Hem weggaat, bidt Hij niet om zelf voorbij te worden gegaan, maar dat wat van Hem weggaat anderen ten goede mag komen. En daarom bidt Hij voor hen die na Hem zouden lijden, zodat de betekenis wordt: mag de kelk van het lijden zo door anderen worden gedronken als door Mij, zonder dat de hoop ver- saagt, zonder gevoel van smart, zonder vrees voor de dood &#187;. Of volgens Hieronymus (Commentaar op Matthaeus (26, 39), 4e B.): &#171; Hij zegt uitdrukkelijk: deze kelk, namelijk van het joodsche volk, die zich niet met onwetendheid kunnen verontschuldigen als zij mij doden, omdat zij wet en Profeten hebben, die Mij aan- kondigen &#187;. Of volgens Dionysius van Alexandri&#235; (Over het Martelaarschap, aan Origenes, 7e H.): &#171; Dat Hij zegt: Neem deze kelk van mij weg, betekent niet, laat zij Mij niet bereiken; want als zij Hem niet bereikte, zou zij niet weggenomen kunnen worden. Maar zoals wat voorbij gaat noch onaangeraakt noch blijvend is, vroeg onze Verlosser, dat de bekoring die Hem enigszins aangreep verdreven mocht worden &#187;. Ambrosius echter en Origenes en Chrysostomus zeggen, dat Hij dit bad als een mens, die met zijn natuurlijke wil voor de dood terugschrikt. Vat men het dus zo op, dat Hij bad, dat hierdoor de andere martelaars navolgers mochten worden, of dat de vrees voor het drinken van de kelk Hem niet zou verwarren of dat de dood Hem niet blijvend zou overwinnen, dan is datgene, waarom Hij vroeg geheel en al vervuld. Houdt men, dat Hij bad dat Hij de kelk van lijden en dood niet zou drinken of niet door het joodsche volk, dan is Zijn gebed wel niet verhoord, omdat de rede, die dit gebed aan God overbracht, niet wilde dat het vervuld werd; maar Hij wilde om ons te onderrichten ons Zijn natuurlijke wil en de bewegingen van Zijn zinnelijk deel, die Hij als mens had, toonen. </nl>
+  <nl>De heiligen leggen dit gebed om het wegnemen der kelk verschillend uit. Want Hilarius zegt (op Matthaeus, 31e H., n. 7): &#171; Als Hij vraagt, dat zij van Hem weggaat, bidt Hij niet om zelf voorbij te worden gegaan, maar dat wat van Hem weggaat anderen ten goede mag komen. En daarom bidt Hij voor hen die na Hem zouden lijden, zodat de betekenis wordt: mag de kelk van het lijden zo door anderen worden gedronken als door Mij, zonder dat de hoop versaagt, zonder gevoel van smart, zonder vrees voor de dood &#187;. Of volgens Hieronymus (Commentaar op Matthaeus (26, 39), 4e B.): &#171; Hij zegt uitdrukkelijk: deze kelk, namelijk van het joodse volk, die zich niet met onwetendheid kunnen verontschuldigen als zij mij doden, omdat zij wet en Profeten hebben, die Mij aankondigen &#187;. Of volgens Dionysius van Alexandri&#235; (Over het Martelaarschap, aan Origenes, 7e H.): &#171; Dat Hij zegt: Neem deze kelk van mij weg, betekent niet, laat zij Mij niet bereiken; want als zij Hem niet bereikte, zou zij niet weggenomen kunnen worden. Maar zoals wat voorbij gaat noch onaangeraakt noch blijvend is, vroeg onze Verlosser, dat de bekoring die Hem enigszins aangreep verdreven mocht worden &#187;. Ambrosius echter en Origenes en Chrysostomus zeggen, dat Hij dit bad als een mens, die met zijn natuurlijke wil voor de dood terugschrikt. Vat men het dus zo op, dat Hij bad, dat hierdoor de andere martelaars navolgers mochten worden, of dat de vrees voor het drinken van de kelk Hem niet zou verwarren of dat de dood Hem niet blijvend zou overwinnen, dan is datgene, waarom Hij vroeg geheel en al vervuld. Houdt men, dat Hij bad dat Hij de kelk van lijden en dood niet zou drinken of niet door het joodse volk, dan is Zijn gebed wel niet verhoord, omdat de rede, die dit gebed aan God overbracht, niet wilde dat het vervuld werd; maar Hij wilde om ons te onderrichten ons Zijn natuurlijke wil en de bewegingen van Zijn zinnelijk deel, die Hij als mens had, tonen. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
@@ -6163,7 +6217,7 @@
   <type>ad</type>
   <index>2</index>
   <reference>4.21.4.ad</reference>
-  <nl>De Heer bad niet voor allen, die Hem kruisigden en niet voor allen, die in Hem zouden geloven, maar alleen voor hen die voorbestemd waren om door Hem het eeuwige leven te krijgen. Hieruit blijkt ook het antwoord op de derde bedenking. </nl>
+  <nl>De Heer bad niet voor allen, die Hem kruisigden en niet voor allen, die in Hem zouden geloven, maar alleen voor hen die voorbestemd waren om door Hem het eeuwige leven te krijgen. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
@@ -6171,6 +6225,15 @@
   <articulus>4</articulus>
   <type>ad</type>
   <index>3</index>
+  <reference>4.21.4.ad</reference>
+  <nl>Hieruit blijkt ook het antwoord op de derde bedenking. </nl>
+  </lemma>
+<lemma>
+    <liber>4</liber>
+  <quaestio>21</quaestio>
+  <articulus>4</articulus>
+  <type>ad</type>
+  <index>4</index>
   <reference>4.21.4.ad</reference>
   <nl>Als er staat: &#171; Ik zal roepen en Gij zult Mij niet verhoren, moet men dit laten slaan op de gevoelens der zinnelijkheid, die voor de dood terugschrikken. Maar zoals werd gezegd (in de Leerstelling), is Hij wel verhoord in de gevoelens van Zijn redelijke wil. </nl>
   </lemma>
@@ -6532,7 +6595,16 @@
   <type>ad</type>
   <index>2</index>
   <reference>4.22.5.ad</reference>
-  <nl>Al moeten Christus&#8217; lijden en dood niet meer herhaald worden, toch blijft de kracht van dit offer in eeuwigheid, omdat Hij zoals in de Hebree&#235;nbrief (10, 14) wordt gezegd, &#171; door een enkel offer de geheiligden voor eeuwigheid tot volmaaktheid heeft gebracht &#187;. &#8212; Hieruit blijkt ook, wat het derde antwoord is. De eenheid van dit offer echter werd onder de Wet hierdoor afgebeeld, dat de hogepriester der Wet eenmaal in het jaar met een plechtig bloedoffer het allerheiligste binnenging, zoals in Leviticus (16) wordt gezegd. Maar het beeld stond hierin bij de werkelijkheid achter, dat dit offer geen eeuwige kracht bezat en die offers dus jaarlijks werden herhaald. </nl>
+  <nl>Al moeten Christus&#8217; lijden en dood niet meer herhaald worden, toch blijft de kracht van dit offer in eeuwigheid, omdat Hij zoals in de Hebree&#235;nbrief (10, 14) wordt gezegd, &#171; door een enkel offer de geheiligden voor eeuwigheid tot volmaaktheid heeft gebracht &#187;. </nl>
+  </lemma>
+<lemma>
+    <liber>4</liber>
+  <quaestio>22</quaestio>
+  <articulus>5</articulus>
+  <type>ad</type>
+  <index>3</index>
+  <reference>4.22.5.ad</reference>
+  <nl>Hieruit blijkt ook, wat het derde antwoord is. De eenheid van dit offer echter werd onder de Wet hierdoor afgebeeld, dat de hogepriester der Wet eenmaal in het jaar met een plechtig bloedoffer het allerheiligste binnenging, zoals in Leviticus (16) wordt gezegd. Maar het beeld stond hierin bij de werkelijkheid achter, dat dit offer geen eeuwige kracht bezat en die offers dus jaarlijks werden herhaald. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
@@ -6667,7 +6739,7 @@
   <type>ad</type>
   <index>1</index>
   <reference>4.23.1.ad</reference>
-  <nl>I. Beschouwt men de mens naar zijn natuur, dan is hij God geen vreemde wat de natuurlijke goederen die hij krijgt betreft, maar wel in de goederen der genade en der heerlijkheid. En hij wordt juist wat deze betreft aangenomen. </nl>
+  <nl>Beschouwt men de mens naar zijn natuur, dan is hij God geen vreemde wat de natuurlijke goederen die hij krijgt betreft, maar wel in de goederen der genade en der heerlijkheid. En hij wordt juist wat deze betreft aangenomen. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
@@ -7324,7 +7396,16 @@
   <type>ad</type>
   <index>1</index>
   <reference>4.25.2.ad</reference>
-  <nl>Deze glossa moet men niet zo opvatten, dat Christus&#8217; vlees buiten verband met Zijn godheid zou aanbeden worden, want dat zou alleen kunnen geschieden, als er verschil was tussen de hypostase van God en mens. Maar het is hierom, zoals Damascenus zegt (t. a. pl.), &#171; dat als gij een scherpzinnig onderscheid maakt tussen wat gij ziet en wat gij begrijpt, Hij als schepsel niet kan aanbeden worden &#187;, namelijk met godsvereering. En beschouwt men de mensheid dus als gescheiden van Gods Woord, dan heeft zij recht op godsdienstige vereering, maar niet een gewone die in het algemeen aan alle schepselen wordt gebracht, maar een bijzondere die hyperdulia wordt genoemd. Hieruit blijkt ook, wat op de tweede en derde bedenking te antwoorden is. Want godsvereering wordt aan Christus&#8217; mensheid niet om haarzelf gebracht, maar om de godheid, waarmee zij verenigd is, en krachtens deze is Christus niet minder dan de Vader. </nl>
+  <nl>Deze glossa moet men niet zo opvatten, dat Christus&#8217; vlees buiten verband met Zijn godheid zou aanbeden worden, want dat zou alleen kunnen geschieden, als er verschil was tussen de hypostase van God en mens. Maar het is hierom, zoals Damascenus zegt (t. a. pl.), &#171; dat als gij een scherpzinnig onderscheid maakt tussen wat gij ziet en wat gij begrijpt, Hij als schepsel niet kan aanbeden worden &#187;, namelijk met godsvereering. En beschouwt men de mensheid dus als gescheiden van Gods Woord, dan heeft zij recht op godsdienstige vereering, maar niet een gewone die in het algemeen aan alle schepselen wordt gebracht, maar een bijzondere die hyperdulia wordt genoemd. </nl>
+  </lemma>
+<lemma>
+    <liber>4</liber>
+  <quaestio>25</quaestio>
+  <articulus>2</articulus>
+  <type>ad</type>
+  <index>2</index>
+  <reference>4.25.2.ad</reference>
+  <nl>Hieruit blijkt ook, wat op de tweede en derde bedenking te antwoorden is. Want godsvereering wordt aan Christus&#8217; mensheid niet om haarzelf gebracht, maar om de godheid, waarmee zij verenigd is, en krachtens deze is Christus niet minder dan de Vader. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
@@ -8161,7 +8242,7 @@
   <type>arg</type>
   <index>1</index>
   <reference>4.3.6.arg</reference>
-  <nl>Men beweert, dat twee goddelijke personen niet &#233;&#233;n en dezelfde natuur kunnen aannemen. &#8212; I. Want veronderstelt men dit, dan zouden zij of &#233;&#233;n mens zijn of meerdere, maar niet meerdere, want zoals door de ene goddelijke natuur in meerdere personen er niet meerdere goden zijn, zo zou &#233;&#233;n menselijke natuur, in meerdere personen niet meer mensen geven. Evenmin zouden zij &#233;&#233;n mens kunnen zijn, want &#233;&#233;n mens is deze bepaalde mens, wat een persoon aangeeft, en zo zou het verschil tussen de goddelijke personen worden opgeheven, wat niet past. Daarom kunnen twee of drie personen niet &#233;&#233;n menselijke natuur aannemen. </nl>
+  <nl>Men beweert, dat twee goddelijke personen niet &#233;&#233;n en dezelfde natuur kunnen aannemen. Want veronderstelt men dit, dan zouden zij of &#233;&#233;n mens zijn of meerdere, maar niet meerdere, want zoals door de ene goddelijke natuur in meerdere personen er niet meerdere goden zijn, zo zou &#233;&#233;n menselijke natuur, in meerdere personen niet meer mensen geven. Evenmin zouden zij &#233;&#233;n mens kunnen zijn, want &#233;&#233;n mens is deze bepaalde mens, wat een persoon aangeeft, en zo zou het verschil tussen de goddelijke personen worden opgeheven, wat niet past. Daarom kunnen twee of drie personen niet &#233;&#233;n menselijke natuur aannemen. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
@@ -11068,7 +11149,7 @@
   <type>co</type>
   <index>1</index>
   <reference>4.8.8.co</reference>
-  <nl>Zoals boven werd gezegd (1&#176; Art.), vinden wij in een natuurlijk hoofd drie dingen, nl. rangorde, volmaaktheid en macht om te be&#239;nvloeden. Wat dus de rangorde in tijd betreft, is de Antichrist het hoofd van de zondaars niet, alsof zijn zonde het eerst was gekomen, zoals de zonde van de duivel de eerste was. Evenmin wordt hij het hoofd der zondaars genoemd om het verwogen invloed uit te oefenen. Want al zou hij ook door uiterlijke be&#239;nvloeding sommige tijdgenoten tot het kwaad brengen, zijn toch zij, die voor hem waren, niet door hem tot de zonde gebracht en hebben zijn boosheid niet nagevolgd. En in dit opzicht zou hij dus niet het hoofd van alle zondaars kunnen worden genoemd, maar van enkelen. Er blijft dus alleen over, dat hij om de volmaaktheid van zijn boosheid het hoofd van alle zondaars wordt genoemd. Daarom zegt de Glossa bij het woord uit de Tweede Brief aan de Thessalonicensen (2, 4): &#171; Zich vertoonend alsof hij God was &#187;, &#171; Zoals in Christus de gehele volheid der godheid heeft gewoond, zo in de Antichrist de volheid van alle zonde &#187;. Maar niet zo, dat zijn mensheid door de duivel in eenheid van persoon zou aangenomen zijn, als Christus' mensheid door Gods Zoon; maar omdat de duivel door verleiding zijn boosheid volmaakter in hem bracht dan in alle anderen. En in dit opzicht zijn alle zondaars, die voor hem kwamen, als een beeld van de Antichrist volgens de Tweede Brief aan de Thessalonicensen (2, 7): &#171; Reeds werkt het geheim der onrechtvaardigheid &#187;. </nl>
+  <nl>Zoals boven werd gezegd (1&#176; Art.), vinden wij in een natuurlijk hoofd drie dingen, nl. rangorde, volmaaktheid en macht om te be&#239;nvloeden. Wat dus de rangorde in tijd betreft, is de Antichrist het hoofd van de zondaars niet, alsof zijn zonde het eerst was gekomen, zoals de zonde van de duivel de eerste was. Evenmin wordt hij het hoofd der zondaars genoemd om het verwogen invloed uit te oefenen. Want al zou hij ook door uiterlijke be&#239;nvloeding sommige tijdgenoten tot het kwaad brengen, zijn toch zij, die voor hem waren, niet door hem tot de zonde gebracht en hebben zijn boosheid niet nagevolgd. En in dit opzicht zou hij dus niet het hoofd van alle zondaars kunnen worden genoemd, maar van enkelen. Er blijft dus alleen over, dat hij om de volmaaktheid van zijn boosheid het hoofd van alle zondaars wordt genoemd. Daarom zegt de Glossa bij het woord uit de Tweede Brief aan de Thessalonicensen (2, 4): &#171; Zich vertonend alsof hij God was &#187;, &#171; Zoals in Christus de gehele volheid der godheid heeft gewoond, zo in de Antichrist de volheid van alle zonde &#187;. Maar niet zo, dat zijn mensheid door de duivel in eenheid van persoon zou aangenomen zijn, als Christus' mensheid door Gods Zoon; maar omdat de duivel door verleiding zijn boosheid volmaakter in hem bracht dan in alle anderen. En in dit opzicht zijn alle zondaars, die voor hem kwamen, als een beeld van de Antichrist volgens de Tweede Brief aan de Thessalonicensen (2, 7): &#171; Reeds werkt het geheim der onrechtvaardigheid &#187;. </nl>
   </lemma>
 <lemma>
     <liber>4</liber>
