@@ -21,6 +21,12 @@
       <xsl:text>    \fancyfoot[CE,CO]{\thepage}&#10;</xsl:text>
       <xsl:text>    \fancyhead[LO,LE,RO,RE]{}&#10;</xsl:text>
       <xsl:text>    \fancyfoot[LO,LE,RO,RE]{}&#10;</xsl:text>
+      <!-- FreeSerif has no emoji glyphs; render them with a fallback font, otherwise
+           xelatex only warns "Missing character" and silently drops them. -->
+      <xsl:text>    \usepackage{newunicodechar}&#10;</xsl:text>
+      <xsl:text>    \newfontfamily\emojifont{Unifont Upper}&#10;</xsl:text>
+      <xsl:text>    \newunicodechar{🤖}{{\emojifont 🤖}}&#10;</xsl:text>
+
       <xsl:text>...&#10;</xsl:text>
       <xsl:text>&#10;</xsl:text>
       <xsl:call-template name="ls"/>
@@ -36,7 +42,7 @@
   <xsl:template name="ls">
     <xsl:text># Lectori Salutem {.unlisted .unnumbered}&#10;</xsl:text>
     <xsl:text>&#10;</xsl:text>
-    <xsl:text>Dit boek is een heruitgave van de Nederlandse vertaling van de Summa Theologiae, die omstreeks 1933 werd gemaakt door een groep Dominicanen. De vertaling besloeg niet de ganse Summa. De helft van deze uitgave werd gecorrigeerd door een klein aantal vrijwilligers en ze werd vervolledigd met behulp van AI. Deze uitgave voldoet geenszins aan de kwaliteitsvoorwaarden die een lezer normaliter van boekuitgaven mag verwachten en wordt aangeboden aan de kostprijs van het drukwerk. Een volledig overzicht van de teksten kan worden geraadpleegd op de website https://summa.gelovenleren.net.&#10;</xsl:text>
+    <xsl:text>Dit boek is een heruitgave van de Nederlandse vertaling van de Summa Theologiae, die omstreeks 1933 werd gemaakt door een groep Dominicanen. De vertaling besloeg niet de ganse Summa. De helft van deze uitgave werd gecorrigeerd door een klein aantal vrijwilligers en de correctie werd vervolledigd met behulp van AI. De ontbrkende delen werden ook met behulp van AI vertaald uit het Latijn; deze vertalingen zijn aangeduid met dit symbooltje: 🤖. Deze uitgave voldoet geenszins aan de kwaliteitsvoorwaarden die een lezer normaliter van boekuitgaven mag verwachten en wordt aangeboden aan de kostprijs van het drukwerk. Een volledig overzicht van de teksten kan worden geraadpleegd op de website https://summa.gelovenleren.net.&#10;</xsl:text>
     <xsl:text>&#10;</xsl:text>
     <xsl:text>A.M.D.G.&#10;</xsl:text>
     <xsl:text>&#10;</xsl:text>

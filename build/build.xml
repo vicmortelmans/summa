@@ -129,13 +129,6 @@ Disallow: /bronbestanden/</echo>
   <delete file="dummy-output.markdown"/>
  </target>
 
- <target name="markdown-1-2" depends="xml_latin_nl">
-  <xslt style="markdown-1-2.xslt" in="xml_latin_nl/xml_latin_nl.xml" out="dummy-output.markdown">
-   <classpath location="${saxon-pe.location.ant}" />
-  </xslt>
-  <delete file="dummy-output.markdown"/>
- </target>
-
  <!-- the markdown header specifies the pdfengine: xelatex and the mainfont: FreeSerif which is
       required to render Greek characters that occur in Secunda Secundae -->
  <target name="pdf" depends="markdown">
@@ -151,24 +144,13 @@ Disallow: /bronbestanden/</echo>
   </apply>
  </target>
   
- <target name="pdf-1-2" depends="markdown-1-2">
-  <apply executable="pandoc" dest="pdf">
-   <srcfile/>
-   <arg line="-f"/>
-   <arg line="markdown"/>
-   <arg line="-o"/>
-   <targetfile/>
-   <arg line="--pdf-engine=xelatex"/>
-   <fileset dir="markdown" includes="*-1-2.md"/>
-   <globmapper from="*.md" to="*.pdf"/>
-  </apply>
- </target>
-  
- <target name="deploy-pdf" depends="pdf,pdf-1-2">
+ <target name="deploy-pdf" depends="pdf">
      <copy todir="../docs/pdf">
-    <fileset dir="pdf" includes="Aquino_Summa-1-2.pdf"/>
+    <fileset dir="pdf" includes="Aquino_Summa_1.pdf"/>
+    <fileset dir="pdf" includes="Aquino_Summa_2.pdf"/>
     <fileset dir="pdf" includes="Aquino_Summa_3.pdf"/>
     <fileset dir="pdf" includes="Aquino_Summa_4.pdf"/>
+    <fileset dir="pdf" includes="Aquino_Summa_5.pdf"/>
   </copy>
  </target>
 

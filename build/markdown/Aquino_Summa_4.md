@@ -14,15 +14,18 @@ header-includes: |
     \fancyfoot[CE,CO]{\thepage}
     \fancyhead[LO,LE,RO,RE]{}
     \fancyfoot[LO,LE,RO,RE]{}
+    \usepackage{newunicodechar}
+    \newfontfamily\emojifont{Unifont Upper}
+    \newunicodechar{🤖}{{\emojifont 🤖}}
 ...
 
 # Lectori Salutem {.unlisted .unnumbered}
 
-Dit boek is een heruitgave van de Nederlandse vertaling van de Summa Theologiae, die omstreeks 1933 werd gemaakt door een groep Dominicanen. De vertaling besloeg niet de ganse Summa. De helft van deze uitgave werd gecorrigeerd door een klein aantal vrijwilligers en ze werd vervolledigd met behulp van AI. Deze uitgave voldoet geenszins aan de kwaliteitsvoorwaarden die een lezer normaliter van boekuitgaven mag verwachten en wordt aangeboden aan de kostprijs van het drukwerk. Een volledig overzicht van de teksten kan worden geraadpleegd op de website https://summa.gelovenleren.net.
+Dit boek is een heruitgave van de Nederlandse vertaling van de Summa Theologiae, die omstreeks 1933 werd gemaakt door een groep Dominicanen. De vertaling besloeg niet de ganse Summa. De helft van deze uitgave werd gecorrigeerd door een klein aantal vrijwilligers en de correctie werd vervolledigd met behulp van AI. De ontbrkende delen werden ook met behulp van AI vertaald uit het Latijn; deze vertalingen zijn aangeduid met dit symbooltje: 🤖. Deze uitgave voldoet geenszins aan de kwaliteitsvoorwaarden die een lezer normaliter van boekuitgaven mag verwachten en wordt aangeboden aan de kostprijs van het drukwerk. Een volledig overzicht van de teksten kan worden geraadpleegd op de website https://summa.gelovenleren.net.
 
 A.M.D.G.
 
-03/12/2026
+04/12/2026
 
 # Proœmium {.unlisted .unnumbered}
 
